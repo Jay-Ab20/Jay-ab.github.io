@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jay-ab</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+      }
+      html{
+        scroll-behavior: smooth;
+      }
+      body {
+        justify-content: center;
+        align-items: center;
+        display: contents;
+      }
+      .container {
+        background-image: url(thumb-1920-805172.jpg);
+        width: 100%;
+        height: 679px;
+        position: relative;
+        overflow: hidden;
+      }
+      .baks {
+        width: 45%;
+        height: 85%;
+        position: absolute;
+        bottom: 50px;
+        top: 50px;
+        left: 40px;
+        background-color: rgba(50, 8, 59, 0.212);
+        backdrop-filter: blur(0px);
+        border-radius: 750px;
+        border:  3px  solid #84d3cc;
+        box-shadow: 0px 0px 50px 10px rgba(112, 201, 223, 0.637);
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        transition: all 0.80s ease-out;
+      }
+
+      .baks:hover {
+        width: 1278px;
+        background-color: rgba(87, 12, 104, 0.479);
+         border-radius: 80px;
+        border:  3px  solid #5d0996f8;
+        box-shadow: 0px 0px 100px 50px rgba(107, 10, 199, 0.774);
+      }
+      
+      
+      .title,
+      .prof,
+      .student,
+      .name,
+      .sub,
+      .it {
+        transition: opacity  ease-in-out;
+      }
+
+      .baks:hover .name,
+      .baks:hover .prof,
+      .baks:hover .student,
+      .baks:hover .title,
+      .baks:hover .sub,
+      .baks:hover .it {
+        opacity: 0;
+      }
+
+      .title {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 3.5rem;
+        font-weight: 100;
+        color: azure;
+        text-shadow: 0 0 10px rgb(79, 14, 122), 0 0 20px rgb(82, 11, 116),
+          0 0 40px rgb(81, 7, 124);
+        font-weight: 800;
+      }
+      .prof,
+      .student,
+      .name,
+      .sub,
+      .it {
+        position: absolute;
+        color: azure;
+        text-shadow: 0 0 10px rgb(79, 14, 122), 0 0 20px rgb(82, 11, 116),
+          0 0 40px rgb(81, 7, 124);
+        font-weight: 800;
+      }
+      .prof {
+        bottom: 160px;
+        left: 50px;
+      }
+      .sub {
+        bottom: 140px;
+        left: 99px;
+      }
+      .student {
+        bottom: 140px;
+        right: 65px;
+      }
+      .name {
+        bottom: 160px;
+        right: 50px;
+      }
+      .it {
+        bottom: 50px;
+        right: 140px;
+        text-decoration: underline;
+        font-weight: 900;
+        font-size: 1.3rem;
+      }
+
+      .bio-container {
+        position: absolute;
+        width: 0;
+        height: 80%;
+        right: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+        opacity: 0;
+        transition: all 0.80s ease-out;
+        overflow: hidden;
+      }
+
+      .baks:hover .bio-container {
+        width: 700px;
+        opacity: 1;
+      }
+      
+
+      .bio {
+        color: azure;
+        line-height: 1.9;
+        font-size: 1.1rem;
+        border-radius: 0px 100px;
+        height: 100%;
+        text-align: justify;
+        padding: 50px;
+       background-color: rgba(87, 12, 104, 0.479);
+        border:  3px  solid #8c0fdff8;
+      }
+
+      .inside {
+        width: 475px;
+        height: 50%;
+        position: absolute;
+        top: 0;
+        opacity: 0;
+        transition: opacity 0.8s ease-in-out;
+      }
+
+      .baks:hover .inside {
+        opacity: 1;
+      }
+
+      .title1,
+      .title2 {
+        position: absolute;
+        font-size: 2.5rem;
+        font-weight: 100;
+        color: azure;
+        text-shadow: 0 0 10px rgb(7, 170, 195), 0 0 20px rgb(5, 115, 142),
+          0 0 40px rgb(8, 107, 169);
+        font-weight: 800;
+      }
+
+      .title1 {
+        top: 55px;
+        left: 225px;
+      }
+
+      .title2 {
+        top: 100px;
+        left: 125px;
+      }
+
+      .prof1,
+      .student1,
+      .name1,
+      .sub1 {
+        position: absolute;
+        color: azure;
+        text-shadow: 0 0 10px rgb(7, 170, 195), 0 0 20px rgb(5, 115, 142),
+          0 0 40px rgb(8, 107, 169);
+        font-weight: 800;
+      }
+      .jay {
+        text-shadow: 0 0 10px rgb(7, 170, 195), 0 0 20px rgb(5, 115, 142),
+          0 0 40px rgb(8, 107, 169);
+        font-weight: 800;
+      }
+      .prof1 {
+        bottom: 100px;
+        left: 50px;
+      }
+
+      .sub1 {
+        bottom: 80px;
+        left: 110px;
+      }
+
+      .student1 {
+        bottom: 80px;
+        right: 68px;
+      }
+
+      .name1 {
+        bottom: 100px;
+        right: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="baks">
+        <span class="title"><i>My</i></span>
+        <span class="title"><i>Autobiography</i></span>
+        <span class="prof"><i>JEROME G. MANGULABNAN</i></span>
+        <span class="sub"><i>Subject Teacher</i></span>
+        <span class="name"><i>JAY B. ALYUNAR</i></span>
+        <span class="student"><i>Student Name</i></span>
+        <span class="it">IT-WS02 Web System Technologies</span>
+        <span style="bottom: 19px; right: 250px" class="it">BSIT-2A</span>
+
+        <div class="bio-container">
+          <div class="bio">
+            <div class="bio-content">
+              My name is <i class="jay"> Jay B, alyunar.</i> I was born on
+              October 20, 2006, in General Tinio, Nueva Ecija, and I am
+              currently 18 years old. I am the son of Nenita Balza and Jerry
+              alyunar. My hobbies listening Music, I enjoy eating and sleeping.
+              In terms of my education, I am a second-year Information
+              Technology (IT) student at Nueva Ecija University of Science and
+              Technology (NEUST) Papaya Off-Campus. Being an IT student is both
+              challenging and exciting, filled with curiosity as I learn new
+              skills that will benefit my future. At this stage in my life, I am
+              continuously learning and discovering more about myself and the
+              world around me. aspiring to be someone who can support my family
+              and those in my community. Through my hobbies, studies, and daily
+              experiences, I have learned to appreciate peace, happiness, and
+              the little things that often go unnoticed by others.
+            </div>
+          </div>
+        </div>
+
+        <div class="inside">
+          <span class="title1"><i>My</i></span>
+          <span class="title2"><i>Autobiography</i></span>
+          <span class="prof1"><i>JEROME G. MANGULABNAN</i></span>
+          <span class="sub1"><i>Subject Teacher</i></span>
+          <span class="name1"><i>JAY B. ALYUNAR</i></span>
+          <span class="student1"><i>Student Name</i></span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
